@@ -1,0 +1,1 @@
+- [FINRA MCP server project](project_finra_mcp.md) — TS/stdio MCP wrapping FINRA Query API; OAuth client_credentials; hybrid generic + curated tools
